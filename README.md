@@ -1,0 +1,2 @@
+# mister-locuras
+una locura
